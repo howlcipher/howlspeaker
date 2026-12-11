@@ -1,6 +1,7 @@
 # HowlSpeaker agent instructions
 
-Read docs/PRODUCT.md, docs/ROADMAP.md and docs/STATUS.md before changes.
+Read docs/PRODUCT.md, docs/M1_ACCEPTANCE.md and docs/STATUS.md before changes.
+Find the canonical plan in the Howl workspace using the root .howlproject marker.
 Inspect Git state and confirm the active milestone. Choose one bounded task,
 identify affected files and tests, implement it, execute verification, record
 evidence and limitations, then update STATUS.md. Stop at the milestone boundary.
