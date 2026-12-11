@@ -22,7 +22,8 @@ of the displayed defaults. Unknown keys, duplicate keys, unsafe budgets,
 and inference enablement are rejected. Config files are limited to 64 KiB.
 These budgets do not apply operating-system limits by themselves.
 
-Read docs/STATUS.md, docs/PRODUCT.md and docs/ROADMAP.md before work.
+Read docs/STATUS.md, docs/PRODUCT.md and [protected M1 acceptance](docs/M1_ACCEPTANCE.md) before work.
+The root `.howlproject` marker identifies the canonical plan in the Howl workspace.
 See docs/RESOURCE_SAFETY.md before any expensive operation.
 No remote uploads, network listeners, voice storage, or synthesis commands exist.
 Application code is MIT licensed; model weights retain their own licenses.

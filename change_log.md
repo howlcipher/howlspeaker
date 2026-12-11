@@ -1,5 +1,9 @@
 # Change log
 
+Canonical project planning now lives in HowlProject. Protected M1
+acceptance remains in docs/M1_ACCEPTANCE.md.
+
+
 ## 0.1.0 foundation
 
 Added installable dependency-free CLI, strict JSON safety budgets and private
